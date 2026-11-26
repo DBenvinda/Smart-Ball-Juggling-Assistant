@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC07CD91-C3EE-4BEF-B0BB-0A9A2397FC91}|Bolinha\\Bolinha.csproj|C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\bolinha\\frmsessionlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DC07CD91-C3EE-4BEF-B0BB-0A9A2397FC91}|Bolinha\\Bolinha.csproj|solutionrelative:bolinha\\frmsessionlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC07CD91-C3EE-4BEF-B0BB-0A9A2397FC91}|Bolinha\\Bolinha.csproj|C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\bolinha\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC07CD91-C3EE-4BEF-B0BB-0A9A2397FC91}|Bolinha\\Bolinha.csproj|solutionrelative:bolinha\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC07CD91-C3EE-4BEF-B0BB-0A9A2397FC91}|Bolinha\\Bolinha.csproj|C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\bolinha\\frmanalyse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DC07CD91-C3EE-4BEF-B0BB-0A9A2397FC91}|Bolinha\\Bolinha.csproj|solutionrelative:bolinha\\frmanalyse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC07CD91-C3EE-4BEF-B0BB-0A9A2397FC91}|Bolinha\\Bolinha.csproj|c:\\users\\diogo\\desktop\\universidade\\fisica\\projeto bolinha final\\programa em c#\\bolinha\\clsreadings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC07CD91-C3EE-4BEF-B0BB-0A9A2397FC91}|Bolinha\\Bolinha.csproj|solutionrelative:bolinha\\clsreadings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC07CD91-C3EE-4BEF-B0BB-0A9A2397FC91}|Bolinha\\Bolinha.csproj|C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\bolinha\\frmanalyse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC07CD91-C3EE-4BEF-B0BB-0A9A2397FC91}|Bolinha\\Bolinha.csproj|solutionrelative:bolinha\\frmanalyse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC07CD91-C3EE-4BEF-B0BB-0A9A2397FC91}|Bolinha\\Bolinha.csproj|C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\bolinha\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DC07CD91-C3EE-4BEF-B0BB-0A9A2397FC91}|Bolinha\\Bolinha.csproj|solutionrelative:bolinha\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC07CD91-C3EE-4BEF-B0BB-0A9A2397FC91}|Bolinha\\Bolinha.csproj|C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\bolinha\\frmsessionlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC07CD91-C3EE-4BEF-B0BB-0A9A2397FC91}|Bolinha\\Bolinha.csproj|solutionrelative:bolinha\\frmsessionlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "clsreadings.cs",
+              "DocumentMoniker": "C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\Bolinha\\clsreadings.cs",
+              "RelativeDocumentMoniker": "Bolinha\\clsreadings.cs",
+              "ToolTip": "C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\Bolinha\\clsreadings.cs",
+              "RelativeToolTip": "Bolinha\\clsreadings.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAAwL4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-14T04:43:48.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmAnalyse.cs",
+              "DocumentMoniker": "C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\Bolinha\\frmAnalyse.cs",
+              "RelativeDocumentMoniker": "Bolinha\\frmAnalyse.cs",
+              "ToolTip": "C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\Bolinha\\frmAnalyse.cs*",
+              "RelativeToolTip": "Bolinha\\frmAnalyse.cs*",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAswIEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-14T01:46:43.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmAnalyse.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\Bolinha\\frmAnalyse.cs",
+              "RelativeDocumentMoniker": "Bolinha\\frmAnalyse.cs",
+              "ToolTip": "C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\Bolinha\\frmAnalyse.cs [Design]*",
+              "RelativeToolTip": "Bolinha\\frmAnalyse.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-14T01:46:41.643Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\Bolinha\\frmMain.cs",
+              "RelativeDocumentMoniker": "Bolinha\\frmMain.cs",
+              "ToolTip": "C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\Bolinha\\frmMain.cs",
+              "RelativeToolTip": "Bolinha\\frmMain.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwBsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-14T00:50:28.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\Bolinha\\frmMain.cs",
+              "RelativeDocumentMoniker": "Bolinha\\frmMain.cs",
+              "ToolTip": "C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\Bolinha\\frmMain.cs [Design]",
+              "RelativeToolTip": "Bolinha\\frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-14T00:50:27.093Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmSessionList.cs",
+              "DocumentMoniker": "C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\Bolinha\\frmSessionList.cs",
+              "RelativeDocumentMoniker": "Bolinha\\frmSessionList.cs",
+              "ToolTip": "C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\Bolinha\\frmSessionList.cs",
+              "RelativeToolTip": "Bolinha\\frmSessionList.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA6wBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-13T23:03:46.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmSessionList.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\Bolinha\\frmSessionList.cs",
+              "RelativeDocumentMoniker": "Bolinha\\frmSessionList.cs",
+              "ToolTip": "C:\\Users\\diogo\\Desktop\\Universidade\\Fisica\\Projeto Bolinha Final\\Programa em C#\\Bolinha\\frmSessionList.cs [Design]",
+              "RelativeToolTip": "Bolinha\\frmSessionList.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-13T23:03:44.964Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

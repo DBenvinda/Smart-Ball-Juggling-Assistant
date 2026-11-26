@@ -1,0 +1,36 @@
+C:\Users\diogo\source\repos\Bolinha\Bolinha\bin\Debug\Bolinha.exe.config
+C:\Users\diogo\source\repos\Bolinha\Bolinha\bin\Debug\Bolinha.exe
+C:\Users\diogo\source\repos\Bolinha\Bolinha\bin\Debug\Bolinha.pdb
+C:\Users\diogo\source\repos\Bolinha\Bolinha\obj\Debug\Bolinha.csproj.AssemblyReference.cache
+C:\Users\diogo\source\repos\Bolinha\Bolinha\obj\Debug\Bolinha.Form1.resources
+C:\Users\diogo\source\repos\Bolinha\Bolinha\obj\Debug\Bolinha.Properties.Resources.resources
+C:\Users\diogo\source\repos\Bolinha\Bolinha\obj\Debug\Bolinha.csproj.GenerateResource.cache
+C:\Users\diogo\source\repos\Bolinha\Bolinha\obj\Debug\Bolinha.csproj.CoreCompileInputs.cache
+C:\Users\diogo\source\repos\Bolinha\Bolinha\obj\Debug\Bolinha.exe
+C:\Users\diogo\source\repos\Bolinha\Bolinha\obj\Debug\Bolinha.pdb
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto_bola\Bolinha\Bolinha\bin\Debug\Bolinha.exe.config
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto_bola\Bolinha\Bolinha\bin\Debug\Bolinha.exe
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto_bola\Bolinha\Bolinha\bin\Debug\Bolinha.pdb
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto_bola\Bolinha\Bolinha\obj\Debug\Bolinha.csproj.AssemblyReference.cache
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto_bola\Bolinha\Bolinha\obj\Debug\Bolinha.Properties.Resources.resources
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto_bola\Bolinha\Bolinha\obj\Debug\Bolinha.csproj.GenerateResource.cache
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto_bola\Bolinha\Bolinha\obj\Debug\Bolinha.csproj.CoreCompileInputs.cache
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto_bola\Bolinha\Bolinha\obj\Debug\Bolinha.exe
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto_bola\Bolinha\Bolinha\obj\Debug\Bolinha.pdb
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto_bola\Bolinha\Bolinha\obj\Debug\Bolinha.frmMain.resources
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto_bola\Bolinha\Bolinha\obj\Debug\Bolinha.frmAnalyse.resources
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto_bola\Bolinha\Bolinha\obj\Debug\Bolinha.frmSessionList.resources
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto_bola\Bolinha\Bolinha\obj\Debug\Bolinha.frmNewSession.resources
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto Bolinha Final\Programa em C#\Bolinha\bin\Debug\Bolinha.exe.config
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto Bolinha Final\Programa em C#\Bolinha\bin\Debug\Bolinha.exe
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto Bolinha Final\Programa em C#\Bolinha\bin\Debug\Bolinha.pdb
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto Bolinha Final\Programa em C#\Bolinha\obj\Debug\Bolinha.csproj.AssemblyReference.cache
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto Bolinha Final\Programa em C#\Bolinha\obj\Debug\Bolinha.frmAnalyse.resources
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto Bolinha Final\Programa em C#\Bolinha\obj\Debug\Bolinha.frmSessionList.resources
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto Bolinha Final\Programa em C#\Bolinha\obj\Debug\Bolinha.frmMain.resources
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto Bolinha Final\Programa em C#\Bolinha\obj\Debug\Bolinha.frmNewSession.resources
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto Bolinha Final\Programa em C#\Bolinha\obj\Debug\Bolinha.Properties.Resources.resources
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto Bolinha Final\Programa em C#\Bolinha\obj\Debug\Bolinha.csproj.GenerateResource.cache
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto Bolinha Final\Programa em C#\Bolinha\obj\Debug\Bolinha.csproj.CoreCompileInputs.cache
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto Bolinha Final\Programa em C#\Bolinha\obj\Debug\Bolinha.exe
+C:\Users\diogo\Desktop\Universidade\Fisica\Projeto Bolinha Final\Programa em C#\Bolinha\obj\Debug\Bolinha.pdb
